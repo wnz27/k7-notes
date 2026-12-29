@@ -940,5 +940,10 @@
   "，直接返回": "failed directly with",
   "，结果直接被当前目录的": ", which was immediately intercepted by the directory's",
   "，要么返回空，要么把规则写进错误的仓库。探测命令改成针对本次会话实际操作的目标项目目录执行：": "on the working directory alone can return empty or target the wrong repo. So detection runs against the actual target project directory worked on in the session:",
-  "，觉得某条规则太细，直接撤掉就行。": "before committing, and drop any rule that feels too granular."
+  "，觉得某条规则太细，直接撤掉就行。": "before committing, and drop any rule that feels too granular.",
+  "1903 字": "1903 words",
+  "distill-archive 目录": "distill-archive directory",
+  "开源仓库地址：": "Open-source repository:",
+  "这个 Skill 的通用版已经开源在": "The generalized version of this skill is open-sourced under",
+  "（Skill 位于": "(the skill lives in"
 }

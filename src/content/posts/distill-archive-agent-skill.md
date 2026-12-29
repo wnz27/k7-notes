@@ -99,7 +99,7 @@ find "<vault-root>" -maxdepth 3 -not -name '.*' | sort
 
 有匹配主题的子目录就沿用，有同主题旧文档就先读原文再合并去重，确实属于新主题再建新文件。密码、Token、私网地址等敏感信息在写入前替换为占位符。
 
-我把去掉本机个人路径后的通用版放进了 [K7s-Arsenal](https://github.com/wnz27/K7s-Arsenal)。开源版只保留了三个文件：
+这个 Skill 的通用版已经开源在 [K7s-Arsenal](https://github.com/wnz27/K7s-Arsenal) 的 [distill-archive 目录](https://github.com/wnz27/K7s-Arsenal/tree/main/skills/distill-archive)。开源版只保留了三个文件：
 
 ```text
 skills/distill-archive/
@@ -118,6 +118,8 @@ skills/distill-archive/
 在不支持 `ConversationService` 的其他 Agent 客户端（比如 Kimi Code、Claude Code 或 Codex）里，环境变量不存在时 Skill 会跳过自动归档，完成笔记写入和 `AGENTS.md` 同步后提示手动归档。
 
 ## 安装与已知限制
+
+开源仓库地址：[https://github.com/wnz27/K7s-Arsenal](https://github.com/wnz27/K7s-Arsenal)（Skill 位于 `skills/distill-archive/`）。
 
 用用户级目录安装可以直接运行：
 
